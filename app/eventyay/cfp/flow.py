@@ -332,8 +332,6 @@ def i18n_string(data, locales):
                 if english:
                     with language(locale):
                         data[locale] = gettext(english)
-                else:
-                    data[locale] = ''
     return LazyI18nString(data)
 
 
